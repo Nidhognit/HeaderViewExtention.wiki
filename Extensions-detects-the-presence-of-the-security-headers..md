@@ -1,3 +1,5 @@
+And then makes an assessment on the security of the application.
+
 Evaluation is done from A to F, where A - the best estimate, F - the worst.
 The assessment is currently taking the following headers:
 
