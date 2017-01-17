@@ -1,3 +1,4 @@
+![](https://drive.google.com/open?id=0B02SH_7XcsmJMFZxZ0dPSXJseVE)
 
 1. Current protocol (HTTP/HTTPS/HTTP 2, etc) and the HTTP status code
 2. HTTP method (GET/POST/PUT/DELETE, etc)
